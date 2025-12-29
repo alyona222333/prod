@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пропозиція Керівнику відділу продажів — Zlata Fortuna Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0c;
+            color: #f0f0f5;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .slide {
+            position: absolute;
+            inset: 0;
+            padding: 6vh 10vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            opacity: 0;
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+            transform: translateY(60px);
+        }
+        .slide.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        h1 {
+            font-size: 5.2rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #ffd700, #ffea80);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.8rem;
+        }
+        h2 {
+            font-size: 3.4rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 1.6rem;
+        }
+        .money {
+            font-size: 4.8rem;
+            font-weight: 800;
+            color: #ffd700;
+            letter-spacing: -1px;
+            margin: 1.2rem 0;
+        }
+        .subtitle, .desc {
+            font-size: 1.45rem;
+            line-height: 1.55;
+            color: #c0c0d0;
+            max-width: 860px;
+        }
+        .highlight { color: #ffd700; font-weight: 600; }
+        .accent-bar {
+            width: 140px;
+            height: 5px;
+            background: linear-gradient(90deg, #ffd700, transparent);
+            margin: 2rem 0;
+            border-radius: 3px;
+        }
+        ul {
+            font-size: 1.4rem;
+            line-height: 1.7;
+            list-style: none;
+            margin-top: 2rem;
+        }
+        ul li {
+            margin: 1.1rem 0;
+            position: relative;
+            padding-left: 2.2rem;
+        }
+        ul li:before {
+            content: "•";
+            color: #ffd700;
+            position: absolute;
+            left: 0;
+            font-size: 2rem;
+            line-height: 1;
+        }
+        .nav {
+            position: fixed;
+            bottom: 5vh;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 2rem;
+            z-index: 100;
+        }
+        .nav-btn {
+            background: rgba(255,215,0,0.12);
+            border: 1px solid rgba(255,215,0,0.4);
+            color: #ffd700;
+            padding: 16px 36px;
+            border-radius: 999px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.35s;
+        }
+        .nav-btn:hover {
+            background: rgba(255,215,0,0.25);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255,215,0,0.18);
+        }
+        @media (max-width: 1024px) {
+            h1 { font-size: 4rem; }
+            h2 { font-size: 2.8rem; }
+            .money { font-size: 3.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="slide active" id="s1">
+    <h1>Zlata Fortuna Group</h1>
+    <div class="accent-bar"></div>
+    <div class="subtitle">Пропозиція Керівнику відділу продажів</div>
+</div>
+
+<div class="slide" id="s2">
+    <h2>Про нас</h2>
+    <div class="accent-bar"></div>
+    <div class="desc">
+        Преміум-консалтингова група.<br>
+        Спеціалізуємося на інвестиційних бізнес-планах (UNIDO / EBRD),<br>
+        глибокій аналітиці ринку, стратегічному плануванні,<br>
+        цифровому маркетингу повного циклу та масштабуванні франшиз.<br><br>
+        Працюємо з дорогими проєктами: від 20–50 тис. грн до кількох мільйонів за проєкт.
+    </div>
+</div>
+
+<div class="slide" id="s3">
+    <h2>Ваші обов’язки</h2>
+    <div class="accent-bar"></div>
+    <ul>
+        <li>Повне керівництво відділом продажів</li>
+        <li>Розробка та контроль планів продажів (місяць / квартал)</li>
+        <li>Особиста відповідальність за виконання KPI відділу</li>
+        <li>Навчання, мотивація та розвиток менеджерів</li>
+        <li>Контроль воронки, якості роботи, скриптів та стандартів</li>
+        <li>Постановка ТЗ маркетингу на ліди</li>
+        <li>Щоденний/щотижневий аналіз та оптимізація процесів</li>
+    </ul>
+</div>
+
+<div class="slide" id="s4">
+    <h2>Умови та заробітна плата</h2>
+    <div class="accent-bar"></div>
+    <div class="money">35 000 грн фікс</div>
+    <div class="money" style="font-size: 3.8rem; margin-top: -0.6rem;">+ 1% від усіх продажів відділу</div>
+    
+    <div class="desc" style="margin-top: 3rem;">
+        Без обмеження по відсотках.<br><br>
+        <span class="highlight">Стажування:</span> перші 2 тижні — оплачувані.<br>
+        Оцінюємо, як заходите, як працюєте, як закриваєте.<br>
+        Якщо все влаштовує обидві сторони — оформлюємо офіційно.<br>
+        Стажування входить в оплату першого місяця.<br>
+        Якщо не підходимо — оплати за 2 тижні немає.
+    </div>
+</div>
+
+<div class="nav">
+    <button class="nav-btn" id="prev">‹ Назад</button>
+    <button class="nav-btn" id="next">Вперед ›</button>
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+let idx = 0;
+
+function show(n) {
+    slides.forEach(s => s.classList.remove('active'));
+    slides[n].classList.add('active');
+}
+
+document.getElementById('next').onclick = () => {
+    idx = (idx + 1) % slides.length;
+    show(idx);
+};
+
+document.getElementById('prev').onclick = () => {
+    idx = (idx - 1 + slides.length) % slides.length;
+    show(idx);
+};
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') document.getElementById('next').click();
+    if (e.key === 'ArrowLeft') document.getElementById('prev').click();
+});
+</script>
+</body>
+</html>
